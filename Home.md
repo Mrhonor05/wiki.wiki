@@ -60,6 +60,3 @@ Outra forma de criar links é através de referencias:
 ![texto](https://i.pinimg.com/236x/c2/c6/1b/c2c61b2b09a5e8366a48582796170aff.jpg)
 
 
-## FREAKBOB NO
-
-![texto](https://th.bing.com/th/id/OIP.dQ9ezjSDhhcXd_AcfaKJiwAAAA?rs=1&pid=ImgDetMain)
