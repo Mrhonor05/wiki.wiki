@@ -39,3 +39,27 @@ Como tem uma linha em branco isto é um novo parágrafo
 * negrito: **este texto está em negrito** e esta __palavra__ tambem
 * riscado: ~~este texto está riscado~~
 * texto monoespaçado/Código; ``print("Olá Mundo)``
+ 
+## Links
+ 
+Para criar um link utiliza-se a sintaxe `[texto](Link)´, por exemplo um link para a pagina inicial da [Universidade do Algarve](https://www.ualg.pt).
+ 
+um link para uma pagina: [pagina2](pagina2)
+ 
+Outra forma de criar links é através de referencias:
+* [Google][GoogleSite]
+* [Github][Github]
+ 
+[GoogleSite]: https://google.com/
+[Github]: https://github.com/
+ 
+[Voltar ao Inicio](#Titulo-de-nivel-2)
+ 
+## Imagens
+ 
+![texto](https://i.pinimg.com/236x/c2/c6/1b/c2c61b2b09a5e8366a48582796170aff.jpg)
+
+
+## FREAKBOB NO
+
+![texto](https://th.bing.com/th/id/OIP.dQ9ezjSDhhcXd_AcfaKJiwAAAA?rs=1&pid=ImgDetMain)
